@@ -1,0 +1,37 @@
+{
+  "FAT-000004": {
+    "topic": "timing",
+    "context": "WTC-11 sister pairs, small and medium colonies",
+    "cohort": "allen-dixon",
+    "limit": "Two colonies from the same study. The gap bands were selected during exploration.",
+    "paper": "pmc12221235"
+  },
+  "FAT-000005": {
+    "topic": "timing",
+    "context": "WTC-11 pairs, large colony, kinship unknown",
+    "cohort": "allen-dixon",
+    "limit": "A distinct movie from the same source. Cells matched by formation frame can be relatives.",
+    "paper": "pmc12221235"
+  },
+  "FAT-000006": {
+    "topic": "geometry",
+    "context": "WTC-11 cell structures across held-out imaging plates",
+    "cohort": "allen-viana",
+    "limit": "One donor line. A win between two fixed exponents does not identify the true exponent.",
+    "paper": "pmc9834050"
+  },
+  "FAT-000007": {
+    "topic": "timing",
+    "context": "hTERT-RPE1, nine imaging wells, FUCCI shape",
+    "cohort": "leger-rpe1",
+    "limit": "Complete cycles only. No 3D nuclear volumes or linked sisters. Well scores share training data.",
+    "dataset": "https://doi.org/10.5281/zenodo.14774038"
+  },
+  "FAT-000009": {
+    "topic": "geometry",
+    "context": "WTC-11 iPS cells, SON marker, six reused plates",
+    "cohort": "allen-viana",
+    "limit": "Within one dataset. Fixed slopes and shared segmentation errors limit interpretation.",
+    "paper": "pmc9834050"
+  }
+}

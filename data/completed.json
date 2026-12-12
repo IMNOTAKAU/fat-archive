@@ -1,0 +1,18 @@
+[
+  {
+    "id": "geometry",
+    "question": "Does measured nuclear surface area predict speckle volume better than the cell-volume proxy?",
+    "status": "ready",
+    "evidence": [
+      "viana-speckles",
+      "FAT-000006/speckles",
+      "FAT-000006/bulk-rule"
+    ],
+    "why": "The paper and replay used different size predictors on the same source. Their agreement cannot distinguish geometry from a size proxy.",
+    "test": "Compare held-out plate error for measured nuclear surface area, nuclear volume and cell volume to the two-thirds power. Fit offsets on training plates only.",
+    "decision": "Consistent lower error for measured area would support a distinct geometric contribution. Similar performance would leave the proxy adequate.",
+    "requires": "Allen Viana metadata. Check six available SON plates and report plate dependence.",
+    "outcome": "FAT-000009/proxy-both",
+    "plan": "https://github.com/IMNOTAKAU/fat-archive/blob/39b1e80397566d26a0b9f35fe1235957b3f3f001/plans/speckles.md"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "pmc524481": {
+    "author": "Cooper",
+    "year": 2004,
+    "title": "Control and maintenance of mammalian cell size",
+    "doi": "10.1186/1471-2121-5-35",
+    "pmid": "15456512",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC524481.1/PMC524481.1.xml",
+    "sha256": "d7f1bd375ca85b6a15f3ec5961aaa80eaa08fe6c96ed9ac4780192fef686d21f"
+  },
+  "pmc6095894": {
+    "author": "Cadart",
+    "year": 2018,
+    "title": "Size control in mammalian cells involves modulation of both growth rate and cell cycle duration",
+    "doi": "10.1038/s41467-018-05393-0",
+    "pmid": "30115907",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6095894.1/PMC6095894.1.xml",
+    "sha256": "ff9ad426ba7a3aa1569a47ef218e07622fef2d6a837ad2190a47b998ae3bc138"
+  },
+  "pmc9834050": {
+    "author": "Viana",
+    "year": 2023,
+    "title": "Integrated intracellular organization and its variations in human iPS cells",
+    "doi": "10.1038/s41586-022-05563-7",
+    "pmid": "36599983",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9834050/fullTextXML",
+    "sha256": "bf79405b1b39812b0ba3a35c2159cb0635eba6271f7736cf6870d3677473e70d"
+  },
+  "pmc10850064": {
+    "author": "Pennacchio",
+    "year": 2024,
+    "title": "N2FXm, a method for joint nuclear and cytoplasmic volume measurements, unravels the osmo-mechanical regulation of nuclear volume in mammalian cells",
+    "doi": "10.1038/s41467-024-45168-4",
+    "pmid": "38326317",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10850064.1/PMC10850064.1.xml",
+    "sha256": "f2d13ec4587c53ee7dde37c6b56ff2faac3bd3fbde8e1870a0d0317566712496"
+  },
+  "pmc11842846": {
+    "author": "Bermudez",
+    "year": 2025,
+    "title": "Regulation of chromatin modifications through coordination of nucleus size and epithelial cell morphology heterogeneity",
+    "doi": "10.1038/s42003-025-07677-w",
+    "pmid": "39979587",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11842846/fullTextXML",
+    "sha256": "0b7602a4a1895726ce3d11abfe8622bb3dff8c58dde7514a4f01ce953bc65b00"
+  },
+  "pmc12221235": {
+    "author": "Dixon",
+    "year": 2025,
+    "title": "Colony context and size-dependent compensation mechanisms give rise to variations in nuclear growth trajectories",
+    "doi": "10.1016/j.cels.2025.101265",
+    "pmid": "40315848",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12221235.1/PMC12221235.1.xml",
+    "sha256": "08db06868b3c4a49fd89e7efb7d5844035a4f8e037139dcdbeb0285c72e1683b"
+  }
+}

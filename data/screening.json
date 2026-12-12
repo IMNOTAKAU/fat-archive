@@ -1,0 +1,878 @@
+{
+  "query": "TITLE_ABS:(\"nuclear volume\" OR \"nuclear size\") AND TITLE_ABS:(\"cell cycle\" OR \"interphase\" OR \"sister cells\") AND OPEN_ACCESS:Y",
+  "response_sha256": "b30db0f358d08c9dc0ae733e9247bbfd28736404e0161e515b5a21a194ead684",
+  "total_hits": 75,
+  "page_size": 100,
+  "candidates": [
+    {
+      "year": "2026",
+      "doi": "10.64898/2026.08.26.747275",
+      "pmcid": null,
+      "pmid": null,
+      "types": [
+        "Preprint"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2026",
+      "doi": "10.3390/plants15213419",
+      "pmcid": "PMC13765618",
+      "pmid": "43029028",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2026",
+      "doi": "10.1002/advs.202524325",
+      "pmcid": "PMC13588007",
+      "pmid": "41867105",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2026",
+      "doi": "10.1242/jcs.264569",
+      "pmcid": "PMC12967143",
+      "pmid": "41560553",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2026",
+      "doi": "10.1080/19491034.2026.2630145",
+      "pmcid": "PMC12928639",
+      "pmid": "41711300",
+      "types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2025",
+      "doi": "10.1101/2025.09.15.676266",
+      "pmcid": null,
+      "pmid": null,
+      "types": [
+        "Preprint"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2024",
+      "doi": "10.1101/2024.12.05.627016",
+      "pmcid": null,
+      "pmid": null,
+      "types": [
+        "Preprint"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2025",
+      "doi": "10.3390/ijms26146896",
+      "pmcid": "PMC12295564",
+      "pmid": "40725144",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2026",
+      "doi": "10.3390/cells15020113",
+      "pmcid": "PMC12839345",
+      "pmid": "41597188",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2025",
+      "doi": "10.1101/gr.279874.124",
+      "pmcid": "PMC12487827",
+      "pmid": "40796281",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2024",
+      "doi": "10.1002/prp2.1203",
+      "pmcid": "PMC11057241",
+      "pmid": "38682818",
+      "types": [
+        "brief-report",
+        "Research Support, Non-U.S. Gov't",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2025",
+      "doi": "10.3390/cells14060404",
+      "pmcid": "PMC11941300",
+      "pmid": "40136653",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2021",
+      "doi": "10.1038/s41598-021-98489-5",
+      "pmcid": "PMC8481278",
+      "pmid": "34588507",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2025",
+      "doi": "10.1111/jnc.70177",
+      "pmcid": "PMC12322803",
+      "pmid": "40762103",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2024",
+      "doi": "10.1083/jcb.202402114",
+      "pmcid": "PMC11211067",
+      "pmid": "38935076",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2022",
+      "doi": "10.1111/dgd.12819",
+      "pmcid": "PMC11520979",
+      "pmid": "36308491",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2024",
+      "doi": "10.3390/cells13171462",
+      "pmcid": "PMC11393957",
+      "pmid": "39273031",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2023",
+      "doi": "10.1038/s41467-023-39563-6",
+      "pmcid": "PMC10313699",
+      "pmid": "37391402",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2023",
+      "doi": "10.7554/elife.80653",
+      "pmcid": "PMC10259489",
+      "pmid": "37219077",
+      "types": [
+        "Research Support, N.I.H., Intramural",
+        "research-article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2019",
+      "doi": "10.1098/rstb.2018.0225",
+      "pmcid": "PMC6627020",
+      "pmid": "31431171",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2023",
+      "doi": "10.7554/elife.84360",
+      "pmcid": "PMC10260010",
+      "pmid": "37096661",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2020",
+      "doi": "10.1371/journal.pgen.1008962",
+      "pmcid": "PMC7428214",
+      "pmid": "32750047",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2019",
+      "doi": "10.1080/15384101.2019.1612696",
+      "pmcid": "PMC6592236",
+      "pmid": "31057046",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2022",
+      "doi": "10.4062/biomolther.2022.070",
+      "pmcid": "PMC9424332",
+      "pmid": "35790893",
+      "types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2023",
+      "doi": "10.1038/s41388-022-02588-0",
+      "pmcid": "PMC9957731",
+      "pmid": "36596845",
+      "types": [
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2022",
+      "doi": "10.3390/cancers14153732",
+      "pmcid": "PMC9367339",
+      "pmid": "35954396",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2023",
+      "doi": "10.3390/cells12091337",
+      "pmcid": "PMC10177161",
+      "pmid": "37174737",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2022",
+      "doi": "10.1016/j.tranon.2021.101336",
+      "pmcid": "PMC8732089",
+      "pmid": "34986454",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2023",
+      "doi": "10.1186/s43141-023-00529-2",
+      "pmcid": "PMC10315361",
+      "pmid": "37393563",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2021",
+      "doi": "10.1038/s42003-021-02798-4",
+      "pmcid": "PMC8590043",
+      "pmid": "34773084",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2017",
+      "doi": "10.1091/mbc.e16-11-0786",
+      "pmcid": "PMC5426852",
+      "pmid": "28356420",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2019",
+      "doi": "10.1091/mbc.e18-04-0204",
+      "pmcid": "PMC6337908",
+      "pmid": "30379612",
+      "types": [
+        "Research Support, N.I.H., Intramural",
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2017",
+      "doi": "10.1038/s41598-017-08243-z",
+      "pmcid": "PMC5554259",
+      "pmid": "28801588",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2023",
+      "doi": "10.1097/pas.0000000000002068",
+      "pmcid": "PMC10348620",
+      "pmid": "37288826",
+      "types": [
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2014",
+      "doi": "10.1083/jcb.201406004",
+      "pmcid": "PMC4137061",
+      "pmid": "25135933",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2017",
+      "doi": "10.3389/fpls.2017.00961",
+      "pmcid": "PMC5466992",
+      "pmid": "28659939",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2017",
+      "doi": "10.1242/bio.022079",
+      "pmcid": "PMC5374399",
+      "pmid": "28108477",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2014",
+      "doi": "10.3390/cells3030865",
+      "pmcid": "PMC4197639",
+      "pmid": "25153163",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2017",
+      "doi": "10.1089/ars.2016.6959",
+      "pmcid": "PMC5678362",
+      "pmid": "28457165",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2017",
+      "doi": "10.3389/fpls.2017.01479",
+      "pmcid": "PMC5591835",
+      "pmid": "28928753",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2019",
+      "doi": "10.1186/s12870-019-1791-1",
+      "pmcid": "PMC6500585",
+      "pmid": "31054574",
+      "types": [
+        "Comparative Study",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2018",
+      "doi": "10.1186/s13014-018-1028-8",
+      "pmcid": "PMC5984731",
+      "pmid": "29859114",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2016",
+      "doi": "10.1242/jcs.188250",
+      "pmcid": "PMC5201014",
+      "pmid": "27831493",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2019",
+      "doi": "10.4062/biomolther.2019.151",
+      "pmcid": "PMC6824621",
+      "pmid": "31646843",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2016",
+      "doi": "10.1091/mbc.e15-07-0467",
+      "pmcid": "PMC4831891",
+      "pmid": "26912791",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2014",
+      "doi": "10.3389/fphys.2014.00529",
+      "pmcid": "PMC4309120",
+      "pmid": "25674063",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2015",
+      "doi": "10.1371/journal.pone.0127511",
+      "pmcid": "PMC4449162",
+      "pmid": "26024529",
+      "types": [
+        "Clinical Trial",
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2017",
+      "doi": "10.12688/wellcomeopenres.12469.2",
+      "pmcid": "PMC5645716",
+      "pmid": "29062917",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2007",
+      "doi": "10.1083/jcb.200708054",
+      "pmcid": "PMC2080919",
+      "pmid": "17998401",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2013",
+      "doi": "10.1091/mbc.e13-01-0043",
+      "pmcid": "PMC3727936",
+      "pmid": "23783035",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2016",
+      "doi": "10.1007/s00418-016-1412-0",
+      "pmcid": "PMC4796325",
+      "pmid": "26847177",
+      "types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2014",
+      "doi": "10.1371/journal.pone.0099143",
+      "pmcid": "PMC4059626",
+      "pmid": "24932611",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2017",
+      "doi": "10.1534/g3.117.039065",
+      "pmcid": "PMC5345706",
+      "pmid": "28143945",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2012",
+      "doi": "10.1371/journal.pgen.1002878",
+      "pmcid": "PMC3415455",
+      "pmid": "22912596",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2007",
+      "doi": "10.1371/journal.pcbi.0030138",
+      "pmcid": "PMC1933473",
+      "pmid": "17676980",
+      "types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2015",
+      "doi": "10.1155/2015/562567",
+      "pmcid": "PMC4539449",
+      "pmid": "26345191",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2014",
+      "doi": "10.1186/1755-8166-7-9",
+      "pmcid": "PMC3926685",
+      "pmid": "24472424",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2016",
+      "doi": "10.1289/ehp.1409029",
+      "pmcid": "PMC4937847",
+      "pmid": "26473631",
+      "types": [
+        "research-article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2012",
+      "doi": "10.1371/journal.pone.0034763",
+      "pmcid": "PMC3321029",
+      "pmid": "22493714",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "1997",
+      "doi": "10.1083/jcb.139.5.1077",
+      "pmcid": "PMC2140217",
+      "pmid": "9382857",
+      "types": [
+        "Research Support, U.S. Gov't, P.H.S.",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2010",
+      "doi": "10.1007/s10529-010-0277-x",
+      "pmcid": "PMC2903698",
+      "pmid": "20429026",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2013",
+      "doi": "10.1371/journal.pone.0080120",
+      "pmcid": "PMC3858113",
+      "pmid": "24348907",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2014",
+      "doi": "10.1186/1472-6882-14-264",
+      "pmcid": "PMC4117973",
+      "pmid": "25056133",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2006",
+      "doi": "10.1371/journal.pcbi.0020139",
+      "pmcid": "PMC1617132",
+      "pmid": "17054391",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2008",
+      "doi": "10.1074/jbc.m802903200",
+      "pmcid": "PMC2459266",
+      "pmid": "18458075",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2008",
+      "doi": "10.1093/ndt/gfn470",
+      "pmcid": "PMC2639064",
+      "pmid": "18784088",
+      "types": [
+        "Review",
+        "Editorial"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "2010",
+      "doi": "10.1186/1471-2121-11-99",
+      "pmcid": "PMC3018409",
+      "pmid": "21144060",
+      "types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "1996",
+      "doi": "10.1083/jcb.135.4.867",
+      "pmcid": "PMC2133388",
+      "pmid": "8922373",
+      "types": [
+        "Research Support, U.S. Gov't, P.H.S.",
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "1985",
+      "doi": "10.1083/jcb.100.5.1623",
+      "pmcid": "PMC2113892",
+      "pmid": "3921555",
+      "types": [
+        "Research Support, U.S. Gov't, P.H.S.",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "1999",
+      "doi": "10.1083/jcb.144.1.11",
+      "pmcid": "PMC2148121",
+      "pmid": "9885240",
+      "types": [
+        "Research Support, U.S. Gov't, P.H.S.",
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "1998",
+      "doi": "10.1083/jcb.141.2.469",
+      "pmcid": "PMC2148446",
+      "pmid": "9548724",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "1973",
+      "doi": "10.1083/jcb.59.3.669",
+      "pmcid": "PMC2109104",
+      "pmid": "4796877",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "1972",
+      "doi": "10.1083/jcb.55.2.433",
+      "pmcid": "PMC2108790",
+      "pmid": "5076782",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    },
+    {
+      "year": "1949",
+      "doi": "10.1085/jgp.32.4.489",
+      "pmcid": "PMC2147170",
+      "pmid": "18114562",
+      "types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "status": "unreviewed"
+    }
+  ],
+  "searched_utc": "2026-12-12"
+}

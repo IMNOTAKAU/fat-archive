@@ -15,20 +15,6 @@
     "requires": "Independent 3D movies with parent IDs and envelope events. Follow the published sister plan for the primary replication."
   },
   {
-    "id": "geometry",
-    "question": "Does measured nuclear surface area predict speckle volume better than the cell-volume proxy?",
-    "status": "ready",
-    "evidence": [
-      "viana-speckles",
-      "FAT-000006/speckles",
-      "FAT-000006/bulk-rule"
-    ],
-    "why": "The paper and replay used different size predictors on the same source. Their agreement cannot distinguish geometry from a size proxy.",
-    "test": "Compare held-out plate error for measured nuclear surface area, nuclear volume and cell volume to the two-thirds power. Fit offsets on training plates only.",
-    "decision": "Consistent lower error for measured area would support a distinct geometric contribution. Similar performance would leave the proxy adequate.",
-    "requires": "Allen Viana metadata. Check six available SON plates and report plate dependence."
-  },
-  {
     "id": "maternal",
     "question": "Does the maternal timing gain survive changing the sampled families?",
     "status": "needs data",
@@ -71,5 +57,20 @@
     "test": "Evaluate phase-specific relationships with the same measurements across held-out cell lines. Compare the difference directly.",
     "decision": "A reproducible interaction would argue against pooling phases. An uncertain interaction would leave the distinction open.",
     "requires": "Comparable phase annotations and volumes across independent lines."
+  },
+  {
+    "id": "geometry-transfer",
+    "status": "needs data",
+    "question": "Will the area rule survive independent segmentation and a new cell line?",
+    "evidence": [
+      "viana-speckles",
+      "FAT-000006/speckles",
+      "FAT-000009/proxy-both",
+      "FAT-000009/volume-both"
+    ],
+    "why": "The same six plates appear in the earlier analysis. Their agreement cannot rule out shared segmentation error.",
+    "test": "Use independently segmented images and compare the locked rules on held-out acquisition batches. Keep the original slope restrictions.",
+    "decision": "A reversal under new segmentation would limit transfer. Consistent gains across batches would motivate testing other cell lines.",
+    "requires": "Independent paired surface, cell volume, nuclear volume and speckle measurements."
   }
 ]

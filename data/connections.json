@@ -1,0 +1,122 @@
+[
+  {
+    "from": "cadart-ht29",
+    "relation": "contrasts",
+    "to": "cadart-hela",
+    "reason": "Same phase and measurement, different lines. The direct difference between lines needs its own test."
+  },
+  {
+    "from": "cadart-g1",
+    "relation": "changes-endpoint",
+    "to": "cadart-ht29",
+    "reason": "Whole-cell size predicted timing differently across phases."
+  },
+  {
+    "from": "cooper-averages",
+    "relation": "motivates",
+    "to": "dixon-time",
+    "reason": "Case mix can obscure a single-cell relationship. The model and observation address different scales."
+  },
+  {
+    "from": "dixon-pooled",
+    "relation": "qualified-by",
+    "to": "dixon-time",
+    "reason": "Same observations, reanalysed by colony time. Do not treat these results as two replications."
+  },
+  {
+    "from": "dixon-time",
+    "relation": "contrasts",
+    "to": "dixon-duration",
+    "reason": "Growth rate and growth duration responded differently to stratification."
+  },
+  {
+    "from": "pennacchio-clock",
+    "relation": "changes-endpoint",
+    "to": "dixon-expansion",
+    "reason": "Envelope breakdown, rounding, formation and growth onset are different events."
+  },
+  {
+    "from": "bermudez-area",
+    "relation": "different-measure",
+    "to": "FAT-000004/direction",
+    "reason": "A 2D rank measured over six hours cannot establish the 3D timing claim."
+  },
+  {
+    "from": "dixon-sisters",
+    "relation": "same-data",
+    "to": "FAT-000004/direction",
+    "reason": "Same two colonies. Ordering and correlation answer distinct questions."
+  },
+  {
+    "from": "dixon-duration",
+    "relation": "same-data",
+    "to": "FAT-000005/transfer-error",
+    "reason": "Dixon already analyzed this movie. The frozen coefficient is a new analysis of existing observations."
+  },
+  {
+    "from": "dixon-mothers",
+    "relation": "same-data",
+    "to": "FAT-000004/memory-both",
+    "reason": "A mother-daughter correlation and incremental forecast accuracy are different quantities."
+  },
+  {
+    "from": "FAT-000004/memory-both",
+    "relation": "qualified-by",
+    "to": "FAT-000004/confidence-both",
+    "reason": "Both observed improvements were positive. Both family-resampled intervals include zero."
+  },
+  {
+    "from": "FAT-000004/grandmother-both",
+    "relation": "limited-by",
+    "to": "FAT-000004/memory-both",
+    "reason": "Only four pairs have a complete grandmother history. The two-generation result cannot fill the gap."
+  },
+  {
+    "from": "FAT-000004/size-both",
+    "relation": "transfer",
+    "to": "FAT-000005/transfer-error",
+    "reason": "The third colony tests the fixed size rule in pairs of unknown kinship, not independent sister replication."
+  },
+  {
+    "from": "FAT-000004/order-both",
+    "relation": "different-measure",
+    "to": "FAT-000007/primary-confirmed",
+    "reason": "Reporter shapes and cycle timing do not measure nuclear volume or sibling order."
+  },
+  {
+    "from": "viana-speckles",
+    "relation": "same-data",
+    "to": "FAT-000006/speckles",
+    "reason": "Surface area and a two-thirds power of cell volume can agree without being interchangeable."
+  },
+  {
+    "from": "pennacchio-ratio",
+    "relation": "different-measure",
+    "to": "FAT-000006/nucleus",
+    "reason": "A cross-sectional scaling estimate does not constrain every instant of division."
+  },
+  {
+    "from": "FAT-000007/primary-confirmed",
+    "relation": "qualified-by",
+    "to": "FAT-000007/median-1h",
+    "reason": "The planned mean comparison passed. The added median comparison was inconclusive."
+  },
+  {
+    "from": "FAT-000007/raw-beats-shape-ci",
+    "relation": "limited-by",
+    "to": "FAT-000007/per-track-norm",
+    "reason": "Full-track scaling may expose future values. Feature sets also differ, so the gap cannot be assigned to leakage alone."
+  },
+  {
+    "from": "viana-speckles",
+    "relation": "same-data",
+    "to": "FAT-000009/proxy-both",
+    "reason": "The paper compared variance contributions. The follow-up predicted volume on held-out plates."
+  },
+  {
+    "from": "FAT-000006/speckles",
+    "relation": "same-data",
+    "to": "FAT-000009/proxy-both",
+    "reason": "The new test directly compared measured area against the proxy that won the earlier comparison."
+  }
+]
