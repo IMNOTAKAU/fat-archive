@@ -1,0 +1,75 @@
+[
+  {
+    "id": "sister-specificity",
+    "question": "Is there a sister-specific timing signal beyond size and time of formation?",
+    "status": "needs data",
+    "evidence": [
+      "dixon-sisters",
+      "FAT-000004/order-both",
+      "FAT-000005/transfer-error",
+      "FAT-000007/primary-confirmed"
+    ],
+    "why": "The rule transferred within one study, but kinship in the third movie is unknown. The RPE1 movies cannot supply the missing labels.",
+    "test": "Compare the locked one-hour rule in verified sisters and time- and position-matched nonrelatives in independent 3D movies. Keep each movie intact.",
+    "decision": "An advantage confined to sisters would favor a family-specific component. Comparable errors would favor a general size association.",
+    "requires": "Independent 3D movies with parent IDs and envelope events. Follow the published sister plan for the primary replication."
+  },
+  {
+    "id": "geometry",
+    "question": "Does measured nuclear surface area predict speckle volume better than the cell-volume proxy?",
+    "status": "ready",
+    "evidence": [
+      "viana-speckles",
+      "FAT-000006/speckles",
+      "FAT-000006/bulk-rule"
+    ],
+    "why": "The paper and replay used different size predictors on the same source. Their agreement cannot distinguish geometry from a size proxy.",
+    "test": "Compare held-out plate error for measured nuclear surface area, nuclear volume and cell volume to the two-thirds power. Fit offsets on training plates only.",
+    "decision": "Consistent lower error for measured area would support a distinct geometric contribution. Similar performance would leave the proxy adequate.",
+    "requires": "Allen Viana metadata. Check six available SON plates and report plate dependence."
+  },
+  {
+    "id": "maternal",
+    "question": "Does the maternal timing gain survive changing the sampled families?",
+    "status": "needs data",
+    "evidence": [
+      "dixon-mothers",
+      "FAT-000004/memory-both",
+      "FAT-000004/confidence-both",
+      "FAT-000004/grandmother-both"
+    ],
+    "why": "An observed gain with wide intervals is different from an unestimable grandmother model.",
+    "test": "In an independent lineage series, compare size and time alone with a model adding maternal duration. Hold out entire movies and refit after family resampling.",
+    "decision": "An interval wholly above zero supports incremental prediction. A crossing interval leaves the effect unresolved.",
+    "requires": "Additional complete families across independent movies."
+  },
+  {
+    "id": "clock-baseline",
+    "question": "Does the first-hour shape forecast consistently beat a median baseline?",
+    "status": "ready",
+    "evidence": [
+      "FAT-000007/primary-confirmed",
+      "FAT-000007/median-1h",
+      "FAT-000007/per-track-norm"
+    ],
+    "why": "The original decision depends on the comparator. A model that predicts a mean may be poorly matched to absolute error.",
+    "test": "Fit a median regression using only the first-hour shape features. Keep the nine well splits and compare against training medians. Label reuse of these data exploratory.",
+    "decision": "A gain across both wells and cells would motivate an external test. A gain only under equal well weights would flag sensitivity to sampling.",
+    "requires": "The two pinned label slices. Fresh wells are needed for confirmation."
+  },
+  {
+    "id": "phase",
+    "question": "Does size predict time remaining equally well across cell-cycle phases?",
+    "status": "needs data",
+    "evidence": [
+      "cadart-g1",
+      "cadart-ht29",
+      "cadart-hela",
+      "dixon-duration"
+    ],
+    "why": "G1 and S–G2 associations differ across cell types. Growth duration is another endpoint.",
+    "test": "Evaluate phase-specific relationships with the same measurements across held-out cell lines. Compare the difference directly.",
+    "decision": "A reproducible interaction would argue against pooling phases. An uncertain interaction would leave the distinction open.",
+    "requires": "Comparable phase annotations and volumes across independent lines."
+  }
+]
